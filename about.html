@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About SysCent Maritime | Maritime Cybersecurity Consulting — Peachtree Corners, GA</title>
+  <meta name="description" content="SysCent Maritime Cybersecurity LLC was founded by a GMDSS-certified Radio Officer and enterprise security engineer in Peachtree Corners, GA. Delivering vessel OT/IT risk assessments and IMO MSC.428(98) compliance. Launching April 2027." />
+  <style>
+    :root {
+      --bg-charcoal: #0b0f17;
+      --bg-navy: #111927;
+      --bg-card: #162032;
+      --steel-border: #263449;
+      --sky-accent: #38bdf8;
+      --sky-hover: #0ea5e9;
+      --text-white: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-charcoal);
+      color: var(--text-white);
+      line-height: 1.68;
+    }
+    a { color: var(--sky-accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header {
+      background: rgba(11, 15, 23, 0.95);
+      border-bottom: 1px solid var(--steel-border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-wrap {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; color: var(--text-white); font-weight: 700; font-size: 1.08rem; }
+    .brand:hover { text-decoration: none; }
+    nav { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+    nav a { color: #cbd5e1; font-size: 0.93rem; font-weight: 500; }
+    nav a:hover, nav a.active { color: var(--sky-accent); text-decoration: none; }
+    .btn-nav { background: var(--sky-accent); color: #0b0f17 !important; padding: 8px 16px; border-radius: 6px; font-weight: 700; }
+
+    .hero {
+      background: radial-gradient(circle at 80% 20%, #172a46 0%, var(--bg-charcoal) 68%);
+      padding: 68px 24px;
+      border-bottom: 1px solid var(--steel-border);
+    }
+    .container { max-width: 1160px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.14);
+      color: #fbbf24;
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .hero h1 { font-size: 2.45rem; margin-bottom: 12px; }
+    .hero p { color: var(--text-muted); font-size: 1.08rem; max-width: 720px; }
+
+    section { padding: 64px 24px; }
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 40px;
+      align-items: start;
+    }
+    .story-text h2 { font-size: 1.9rem; margin-bottom: 18px; }
+    .story-text p { color: #cbd5e1; margin-bottom: 18px; font-size: 1.02rem; }
+    .btn-primary {
+      display: inline-block;
+      background: var(--sky-accent);
+      color: #0b0f17;
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-weight: 700;
+      margin-top: 8px;
+    }
+    .btn-primary:hover { background: var(--sky-hover); text-decoration: none; }
+
+    .cred-stack { display: grid; gap: 16px; }
+    .cred-card {
+      background: var(--bg-card);
+      border: 1px solid var(--steel-border);
+      border-radius: 10px;
+      padding: 20px;
+    }
+    .cred-card h3 { color: var(--sky-accent); font-size: 1.05rem; margin-bottom: 6px; }
+    .cred-card p { color: var(--text-muted); font-size: 0.92rem; }
+
+    .mission-box {
+      background: var(--bg-navy);
+      border: 1px solid var(--steel-border);
+      border-radius: 12px;
+      padding: 40px;
+      margin-top: 48px;
+    }
+    .mission-box h2 { font-size: 1.65rem; margin-bottom: 12px; }
+    .mission-box p { color: #cbd5e1; font-size: 1.05rem; max-width: 840px; }
+
+    footer {
+      background: #070a10;
+      border-top: 1px solid var(--steel-border);
+      padding: 44px 24px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+    .footer-grid { max-width: 1160px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 24px; }
+    .footer-links { display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 12px; }
+    @media (max-width: 860px) { .story-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="index.html" class="brand">
+        <svg width="34" height="34" viewBox="0 0 40 40" fill="none">
+          <path d="M20 3L6 9V19C6 28.2 11.9 36.6 20 39C28.1 36.6 34 28.2 34 19V9L20 3Z" fill="#162032" stroke="#38BDF8" stroke-width="2"/>
+          <path d="M20 10V27M13 17H27M12 24C14.5 27.5 17 29 20 29C23 29 25.5 27.5 28 24" stroke="#F8FAFC" stroke-width="2.2" stroke-linecap="round"/>
+
