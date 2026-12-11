@@ -1,212 +1,136 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About SysCent Maritime | Maritime Cybersecurity Consulting — Peachtree Corners, GA</title>
-  <meta name="description" content="SysCent Maritime Cybersecurity LLC was founded by a GMDSS-certified Radio Officer and enterprise security engineer in Peachtree Corners, GA. Delivering vessel OT/IT risk assessments and IMO MSC.428(98) compliance. Launching April 2027." />
+  <title>About | SysCent Maritime Cybersecurity LLC</title>
   <style>
     :root {
       --bg-charcoal: #0b0f17;
-      --bg-navy: #111927;
       --bg-card: #162032;
       --steel-border: #263449;
       --sky-accent: #38bdf8;
-      --sky-hover: #0ea5e9;
       --text-white: #f8fafc;
       --text-muted: #94a3b8;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg-charcoal);
-      color: var(--text-white);
-      line-height: 1.68;
-    }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg-charcoal); color: var(--text-white); line-height: 1.68; }
     a { color: var(--sky-accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    header {
-      background: rgba(11, 15, 23, 0.96);
-      border-bottom: 1px solid var(--steel-border);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-    .nav-wrap {
-      max-width: 1160px;
-      margin: 0 auto;
-      padding: 16px 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
+    header { background: rgba(11,15,23,0.96); border-bottom: 1px solid var(--steel-border); position: sticky; top: 0; z-index: 100; }
+    .nav-wrap { max-width: 1160px; margin: 0 auto; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
     .brand { display: flex; align-items: center; gap: 12px; color: var(--text-white); font-weight: 700; font-size: 1.08rem; }
-    .brand:hover { text-decoration: none; }
     nav { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
     nav a { color: #cbd5e1; font-size: 0.93rem; font-weight: 500; }
-    nav a:hover, nav a.active { color: var(--sky-accent); text-decoration: none; }
     .btn-nav { background: var(--sky-accent); color: #0b0f17 !important; padding: 8px 16px; border-radius: 6px; font-weight: 700; }
-
-    .hero {
-      background: radial-gradient(circle at 80% 20%, #172a46 0%, var(--bg-charcoal) 68%);
-      padding: 68px 24px;
-      border-bottom: 1px solid var(--steel-border);
-    }
+    .page-header { background: radial-gradient(circle at 75% 15%, #172a46 0%, var(--bg-charcoal) 70%); padding: 56px 24px 44px; border-bottom: 1px solid var(--steel-border); }
     .container { max-width: 1160px; margin: 0 auto; }
-    .badge {
-      display: inline-block;
-      background: rgba(245, 158, 11, 0.14);
-      color: #fbbf24;
-      border: 1px solid rgba(245, 158, 11, 0.35);
-      padding: 5px 14px;
-      border-radius: 999px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
-    .hero h1 { font-size: 2.45rem; margin-bottom: 12px; }
-    .hero p { color: var(--text-muted); font-size: 1.08rem; max-width: 720px; }
-
-    section { padding: 64px 24px; }
-    .story-grid {
-      display: grid;
-      grid-template-columns: 1.3fr 0.7fr;
-      gap: 40px;
-      align-items: start;
-    }
-    .story-text h2 { font-size: 1.9rem; margin-bottom: 18px; }
-    .story-text p { color: #cbd5e1; margin-bottom: 18px; font-size: 1.02rem; }
-    .btn-primary {
-      display: inline-block;
-      background: var(--sky-accent);
-      color: #0b0f17;
-      padding: 12px 24px;
-      border-radius: 6px;
-      font-weight: 700;
-      margin-top: 8px;
-    }
-    .btn-primary:hover { background: var(--sky-hover); text-decoration: none; }
-
-    .cred-stack { display: grid; gap: 16px; }
-    .cred-card {
-      background: var(--bg-card);
-      border: 1px solid var(--steel-border);
-      border-radius: 10px;
-      padding: 20px;
-    }
-    .cred-card h3 { color: var(--sky-accent); font-size: 1.05rem; margin-bottom: 6px; }
-    .cred-card p { color: var(--text-muted); font-size: 0.92rem; }
-
-    .mission-box {
-      background: var(--bg-navy);
-      border: 1px solid var(--steel-border);
-      border-radius: 12px;
-      padding: 40px;
-      margin-top: 48px;
-    }
-    .mission-box h2 { font-size: 1.65rem; margin-bottom: 12px; }
-    .mission-box p { color: #cbd5e1; font-size: 1.05rem; max-width: 840px; }
-
-    footer {
-      background: #070a10;
-      border-top: 1px solid var(--steel-border);
-      padding: 44px 24px;
-      color: var(--text-muted);
-      font-size: 0.9rem;
-    }
-    .footer-grid { max-width: 1160px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 24px; }
-    .footer-links { display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 12px; }
-    @media (max-width: 860px) { .story-grid { grid-template-columns: 1fr; } }
+    .eyebrow { color: var(--sky-accent); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 10px; }
+    h1 { font-size: 2.35rem; font-weight: 800; margin-bottom: 14px; }
+    .lead { color: var(--text-muted); font-size: 1.06rem; max-width: 780px; }
+    .visual-box { background: var(--bg-card); border: 1px solid var(--steel-border); border-radius: 12px; padding: 20px; margin-top: 32px; box-shadow: 0 16px 32px rgba(0,0,0,0.35); }
+    section { padding: 56px 24px 76px; }
+    .split { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 32px; align-items: start; }
+    .card { background: var(--bg-card); border: 1px solid var(--steel-border); border-radius: 10px; padding: 30px; }
+    .card h2 { font-size: 1.35rem; margin-bottom: 14px; color: var(--text-white); }
+    .card p { color: #cbd5e1; margin-bottom: 16px; font-size: 0.98rem; }
+    .stat-box { border-left: 3px solid var(--sky-accent); padding-left: 16px; margin-bottom: 22px; }
+    .stat-num { font-size: 1.85rem; font-weight: 800; color: var(--sky-accent); line-height: 1.1; }
+    .stat-label { color: var(--text-muted); font-size: 0.9rem; margin-top: 4px; }
+    footer { background: #070a10; border-top: 1px solid var(--steel-border); padding: 40px 24px; color: var(--text-muted); font-size: 0.9rem; }
+    @media (max-width: 820px) { .split { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
-
   <header>
     <div class="nav-wrap">
       <a href="index.html" class="brand">
-        <svg width="34" height="34" viewBox="0 0 40 40" fill="none">
-          <path d="M20 3L6 9V19C6 28.2 11.9 36.6 20 39C28.1 36.6 34 28.2 34 19V9L20 3Z" fill="#162032" stroke="#38BDF8" stroke-width="2"/>
-          <path d="M20 10V27M13 17H27M12 24C14.5 27.5 17 29 20 29C23 29 25.5 27.5 28 24" stroke="#F8FAFC" stroke-width="2.2" stroke-linecap="round"/>
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="18" fill="#0f172a" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <path d="M20 5L8 10V19C8 27.2 13.1 34.6 20 37C26.9 34.6 32 27.2 32 19V10L20 5Z" fill="#162032" stroke="#38BDF8" stroke-width="2"/>
+          <path d="M20 11V26M14 17H26M13 23C15.5 26 17.5 27.5 20 27.5C22.5 27.5 24.5 26 27 23" stroke="#F8FAFC" stroke-width="2" stroke-linecap="round"/>
         </svg>
         <span>SysCent Maritime Cybersecurity LLC</span>
       </a>
       <nav>
         <a href="index.html">Home</a>
         <a href="services.html">Services</a>
-        <a href="about.html" class="active">About</a>
+        <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
         <a href="contact.html" class="btn-nav">Request Assessment</a>
       </nav>
     </div>
   </header>
 
-  <section class="hero">
+  <div class="page-header">
     <div class="container">
-      <div class="badge">Pre-Launch &bull; Operational April 2027</div>
-      <h1>About SysCent Maritime</h1>
-      <p>Maritime cybersecurity expertise built at sea and hardened in enterprise security engineering.</p>
+      <div class="eyebrow">Leadership &amp; Maritime Heritage</div>
+      <h1>Built at Sea. Engineered in the Cloud.</h1>
+      <p class="lead">SysCent Maritime Cybersecurity LLC bridges the operational gap between ocean-going bridge watchkeeping and modern enterprise cyber defense.</p>
+
+      <div class="visual-box">
+        <svg viewBox="0 0 920 190" width="100%" xmlns="http://w3.org">
+          <rect width="920" height="190" rx="8" fill="#090e17"/>
+          <text x="460" y="26" fill="#38bdf8" font-size="12" font-weight="bold" text-anchor="middle" letter-spacing="1.4">50+ YEARS COMBINED MARITIME &amp; CYBERSECURITY CONVERGENCE</text>
+          <line x1="120" y1="88" x2="800" y2="88" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+          <circle cx="160" cy="88" r="14" fill="#38bdf8"/>
+          <text x="160" y="92" fill="#090e17" font-size="11" font-weight="bold" text-anchor="middle">01</text>
+          <text x="160" y="58" fill="#38bdf8" font-size="12" font-weight="bold" text-anchor="middle">20+ YEARS AT SEA</text>
+          <text x="160" y="122" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">GMDSS Radio Officer</text>
+          <text x="160" y="140" fill="#94a3b8" font-size="10" text-anchor="middle">Bridge Electronics, SATCOM,</text>
+          <text x="160" y="155" fill="#94a3b8" font-size="10" text-anchor="middle">Radar, ARPA &amp; Navigation OT</text>
+
+          <circle cx="460" cy="88" r="14" fill="#34d399"/>
+          <text x="460" y="92" fill="#090e17" font-size="11" font-weight="bold" text-anchor="middle">02</text>
+          <text x="460" y="58" fill="#34d399" font-size="12" font-weight="bold" text-anchor="middle">30+ YEARS CLOUD &amp; INFRA</text>
+          <text x="460" y="122" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">Enterprise Security Architect</text>
+          <text x="460" y="140" fill="#94a3b8" font-size="10" text-anchor="middle">Zero-Trust Networks, Cloud Defense,</text>
+          <text x="460" y="155" fill="#94a3b8" font-size="10" text-anchor="middle">Critical Infrastructure Governance</text>
+
+          <circle cx="760" cy="88" r="14" fill="#fbbf24"/>
+          <text x="760" y="92" fill="#090e17" font-size="11" font-weight="bold" text-anchor="middle">03</text>
+          <text x="760" y="58" fill="#fbbf24" font-size="12" font-weight="bold" text-anchor="middle">APRIL 2027 LAUNCH</text>
+          <text x="760" y="122" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">SysCent Maritime &amp; MCAII</text>
+          <text x="760" y="140" fill="#94a3b8" font-size="10" text-anchor="middle">Vessel OT/IT Audits, IMO/IACS</text>
+          <text x="760" y="155" fill="#94a3b8" font-size="10" text-anchor="middle">Readiness &amp; Crew Cyber Training</text>
+        </svg>
+      </div>
     </div>
-  </section>
+  </div>
 
   <section>
-    <div class="container">
-      <div class="story-grid">
-        <div class="story-text">
-          <h2>Founded at the Intersection of Sea and Cyber</h2>
-          <p>SysCent Maritime Cybersecurity LLC was founded in Peachtree Corners, Georgia, by a practitioner who has spent decades on both sides of the maritime technology equation — at sea as a GMDSS-certified Radio Officer aboard commercial vessels, and ashore as an enterprise cloud and infrastructure security engineer.</p>
-          <p>That dual background is rare in maritime cybersecurity. Most consultants approach vessel systems from a pure IT security perspective, without firsthand knowledge of how ECDIS, GNSS, GMDSS, and propulsion control systems actually operate under real-world conditions. SysCent Maritime brings both — the operational credibility of a mariner and the technical rigor of a security engineer.</p>
-          <p>We are currently in pre-launch development ahead of our operational launch in April 2027, accepting early partnership and assessment inquiries from shipping companies, vessel operators, fleet managers, and port logistics firms who want to get ahead of the regulatory and threat landscape.</p>
-          <a href="contact.html" class="btn-primary">Request a Maritime Cyber Assessment</a>
-        </div>
-
-        <div class="cred-stack">
-          <div class="cred-card">
-            <h3>GMDSS Radio Officer</h3>
-            <p>Decades of merchant marine service operating and maintaining vessel communications and navigation systems.</p>
-          </div>
-          <div class="cred-card">
-            <h3>Enterprise Security Engineering</h3>
-            <p>Cloud and infrastructure security engineering experience across complex enterprise environments.</p>
-          </div>
-          <div class="cred-card">
-            <h3>Regulatory Expertise</h3>
-            <p>Deep working knowledge of IMO MSC.428(98), USCG, BIMCO, and IACS UR E26/E27 frameworks.</p>
-          </div>
-          <div class="cred-card">
-            <h3>Peachtree Corners, GA</h3>
-            <p>Based at 6075 The Corners Pkwy NW #210, Peachtree Corners, GA 30092.</p>
-          </div>
-        </div>
+    <div class="container split">
+      <div class="card">
+        <h2>Why Domain Experience Matters at Sea</h2>
+        <p>Traditional shore-based IT consultants often apply corporate office assumptions to ocean-going vessels — recommending aggressive network scans that disrupt steering or propulsion telemetry, or cloud-dependent tools that fail over high-latency satellite links.</p>
+        <p><strong>Syscent Maritime Cybersecurity LLC</strong> was founded in Peachtree Corners, Georgia by <strong>Dilip K. Deshpande</strong> to solve that disconnect. Combining over two decades of hands-on shipboard service as a GMDSS-certified Radio Officer with three decades of enterprise cloud and infrastructure security engineering, SysCent delivers pragmatic security controls respected by both Masters and Chief Information Security Officers.</p>
+        <p>Alongside commercial advisory services, SysCent supports maritime workforce readiness through the <a href="https://github.io" target="_blank">Maritime Cybersecurity &amp; AI Institute (MCAII)</a>, an open curriculum designed for seafarers, port operators, and marine superintendents.</p>
       </div>
 
-      <div class="mission-box">
-        <h2>Our Mission</h2>
-        <p>To protect the vessels, ports, and supply chains that move the world's commerce — by delivering maritime cybersecurity services grounded in real operational experience and aligned to the international standards that govern the industry.</p>
+      <div class="card">
+        <h2>Leadership Credentials</h2>
+        <div class="stat-box">
+          <div class="stat-num">20+ Years</div>
+          <div class="stat-label">Deep-sea service as a GMDSS-certified Radio Officer responsible for bridge electronics, satellite communications, and navigation systems.</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">30+ Years</div>
+          <div class="stat-label">Enterprise infrastructure, cloud architecture, and mission-critical cybersecurity engineering experience.</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">50+ Years</div>
+          <div class="stat-label">Combined maritime operational heritage and cyber risk governance ahead of our April 2027 operational launch.</div>
+        </div>
       </div>
     </div>
   </section>
 
   <footer>
-    <div class="footer-grid">
-      <div>
-        <p style="color:#f8fafc; font-weight:700; margin-bottom:6px;">Syscent Maritime Cybersecurity LLC</p>
-        <p>Bridge-to-engine maritime cybersecurity — vessel OT/IT risk assessments, regulatory compliance, incident response, and port security advisory.</p>
-        <p style="margin-top:8px;">6075 The Corners Pkwy NW #210, Peachtree Corners, GA 30092 &bull; <a href="mailto:dilip@syscentmaritime.com">dilip@syscentmaritime.com</a></p>
-      </div>
-      <div>
-        <div class="footer-links">
-          <a href="index.html">Home</a>
-          <a href="services.html">Services</a>
-          <a href="about.html">About</a>
-          <a href="contact.html">Contact</a>
-          <a href="https://dilipdd1951.github.io/mcaii/" target="_blank" rel="noopener">MCAII Non-Profit Institute &nearr;</a>
-        </div>
-        <p>&copy; 2026 Syscent Maritime Cybersecurity LLC. All rights reserved. — Peachtree Corners, Georgia</p>
-      </div>
+    <div class="container" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px;">
+      <div><strong>Syscent Maritime Cybersecurity LLC</strong> &bull; 6075 The Corners Pkwy NW #210, Peachtree Corners, GA 30092 &bull; <a href="mailto:dilip@syscentmaritime.com">dilip@syscentmaritime.com</a></div>
+      <div><a href="https://github.io" target="_blank">MCAII Training Portal &nearr;</a></div>
     </div>
   </footer>
-
 </body>
 </html>
