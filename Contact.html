@@ -18,7 +18,7 @@
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background-color: var(--bg-charcoal);
       color: var(--text-white);
       line-height: 1.65;
@@ -26,7 +26,7 @@
     a { color: var(--sky-accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
     header {
-      background: rgba(11, 15, 23, 0.95);
+      background: rgba(11, 15, 23, 0.96);
       border-bottom: 1px solid var(--steel-border);
       position: sticky;
       top: 0;
@@ -147,75 +147,94 @@
         <svg width="34" height="34" viewBox="0 0 40 40" fill="none">
           <path d="M20 3L6 9V19C6 28.2 11.9 36.6 20 39C28.1 36.6 34 28.2 34 19V9L20 3Z" fill="#162032" stroke="#38BDF8" stroke-width="2"/>
           <path d="M20 10V27M13 17H27M12 24C14.5 27.5 17 29 20 29C23 29 25.5 27.5 28 24" stroke="#F8FAFC" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <span>SysCent Maritime Cybersecurity LLC</span>
+      </a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="contact.html" class="btn-nav">Request Assessment</a>
+      </nav>
+    </div>
+  </header>
 
-SysCent Maritime Cybersecurity LLC
-Home
-Services
-About
-Contact
-Request Assessment
-Pre-Launch • Operational Launch April 2027
-Request a Maritime Cyber Assessment
-SysCent Maritime is accepting pre-launch inquiries. Tell us about your vessel, fleet, or port security needs and we will be in touch.
-Direct Email
-dilip@syscentmaritime.com
-For assessment inquiries, partnership discussions, and pre-launch consultations.
-Headquarters Location
-Syscent Maritime Cybersecurity LLC
-6075 The Corners Pkwy NW #210
-Peachtree Corners, GA 30092, USA
-Operational Timeline
-Pre-Launch • Operational Launch April 2027
-Accepting early vessel, fleet, and terminal advisory inquiries worldwide.
-Full Name *
-Company / Organization
-Organization Type
-Select organization type...
-Shipping Company
-Vessel Operator
-Fleet Manager
-Port Authority / Terminal Operator
-Port Logistics Firm
-Government / Regulatory Agency
-Other
-Email Address *
-Service of Interest
-Select a service...
-Vessel OT & IT Risk Assessment
-IMO / USCG / BIMCO / IACS Compliance Readiness
-Maritime Incident Response & Tabletop Exercise
-Port & Supply Chain Security Advisory
-General Inquiry
-Tell us about your needs *
-Send Inquiry
-Prefer your email client? Click here to email dilip@syscentmaritime.com directly.
-Bridge-to-engine maritime cybersecurity — vessel OT/IT risk assessments, regulatory compliance, incident response, and port security advisory.
-6075 The Corners Pkwy NW #210, Peachtree Corners, GA 30092 • dilip@syscentmaritime.com
-Home
-Services
-About
-Contact
-MCAII Non-Profit Institute ↗
-© 2026 Syscent Maritime Cybersecurity LLC. All rights reserved. — Peachtree Corners, Georgia
-  
-    function handleInquiry(e) {
-      e.preventDefault();
-      const name = document.getElementById('fullName').value;
-      const org = document.getElementById('org').value;
-      const orgType = document.getElementById('orgType').value;
-      const email = document.getElementById('email').value;
-      const service = document.getElementById('service').value;
-      const notes = document.getElementById('notes').value;
+  <section class="hero">
+    <div class="container">
+      <div class="badge">Pre-Launch &bull; Operational Launch April 2027</div>
+      <h1>Request a Maritime Cyber Assessment</h1>
+      <p>SysCent Maritime is accepting pre-launch inquiries. Tell us about your vessel, fleet, or port security needs and we will be in touch.</p>
+    </div>
+  </section>
 
-      const subject = encodeURIComponent(`Maritime Cyber Assessment Inquiry — ${service} (${name})`);
-      const body = encodeURIComponent(
-        `Full Name: ${name}\n` +
-        `Company / Organization: ${org}\n` +
-        `Organization Type: ${orgType}\n` +
-        `Email Address: ${email}\n` +
-        `Service of Interest: ${service}\n\n` +
-        `Needs & Details:\n${notes}`
-      );
-      window.location.href = `mailto:dilip@syscentmaritime.com?subject=${subject}&body=${body}`;
-    }
-  
+  <section>
+    <div class="container contact-grid">
+      <div>
+        <div class="info-card">
+          <h3>Direct Email</h3>
+          <p><a href="mailto:dilip@syscentmaritime.com">dilip@syscentmaritime.com</a></p>
+          <p style="margin-top:6px; font-size:0.88rem; color:#94a3b8;">For assessment inquiries, partnership discussions, and pre-launch consultations.</p>
+        </div>
+        <div class="info-card">
+          <h3>Headquarters Location</h3>
+          <p>Syscent Maritime Cybersecurity LLC<br />6075 The Corners Pkwy NW #210<br />Peachtree Corners, GA 30092, USA</p>
+        </div>
+        <div class="info-card">
+          <h3>Operational Timeline</h3>
+          <p>Pre-Launch &bull; Operational Launch April 2027</p>
+          <p style="margin-top:6px; font-size:0.88rem; color:#94a3b8;">Accepting early vessel, fleet, and terminal advisory inquiries worldwide.</p>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <form onsubmit="handleInquiry(event)">
+          <div class="form-group">
+            <label for="fullName">Full Name *</label>
+            <input type="text" id="fullName" required placeholder="Capt. / Chief Eng. / Director Name" />
+          </div>
+          <div class="form-group">
+            <label for="org">Company / Organization</label>
+            <input type="text" id="org" placeholder="Shipping Company or Port Authority" />
+          </div>
+          <div class="form-group">
+            <label for="orgType">Organization Type</label>
+            <select id="orgType">
+              <option value="Shipping Company">Shipping Company</option>
+              <option value="Vessel Operator">Vessel Operator</option>
+              <option value="Fleet Manager">Fleet Manager</option>
+              <option value="Port Authority / Terminal Operator">Port Authority / Terminal Operator</option>
+              <option value="Port Logistics Firm">Port Logistics Firm</option>
+              <option value="Government / Regulatory Agency">Government / Regulatory Agency</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" required placeholder="name@company.com" />
+          </div>
+          <div class="form-group">
+            <label for="service">Service of Interest</label>
+            <select id="service">
+              <option value="Vessel OT & IT Risk Assessment">Vessel OT &amp; IT Risk Assessment</option>
+              <option value="IMO / USCG / BIMCO / IACS Compliance Readiness">IMO / USCG / BIMCO / IACS Compliance Readiness</option>
+              <option value="Maritime Incident Response & Tabletop Exercise">Maritime Incident Response &amp; Tabletop Exercise</option>
+              <option value="Port & Supply Chain Security Advisory">Port &amp; Supply Chain Security Advisory</option>
+              <option value="General Inquiry">General Inquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="notes">Tell us about your needs *</label>
+            <textarea id="notes" rows="4" required placeholder="Fleet size, vessel types, target compliance timelines, or port/terminal scope..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Inquiry</button>
+          <p class="fallback-note">Prefer your email client? <a href="mailto:dilip@syscentmaritime.com">Click here to email dilip@syscentmaritime.com directly.</a></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <p style="color:#f8fafc; font-weight:700; margin-bottom:6px;">Syscent Maritime Cybersecurity LLC</p>
