@@ -1,152 +1,58 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact SysCent Maritime | Request a Maritime Cyber Assessment — Peachtree Corners, GA</title>
-  <meta name="description" content="Request a maritime cybersecurity assessment from Syscent Maritime Cybersecurity LLC. Vessel OT/IT risk assessments, IMO MSC.428(98) & IACS UR E26/E27 compliance, incident response, and port security advisory. Peachtree Corners, GA." />
+  <title>Contact | SysCent Maritime Cybersecurity LLC</title>
   <style>
     :root {
       --bg-charcoal: #0b0f17;
-      --bg-navy: #111927;
       --bg-card: #162032;
       --steel-border: #263449;
       --sky-accent: #38bdf8;
-      --sky-hover: #0ea5e9;
       --text-white: #f8fafc;
       --text-muted: #94a3b8;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg-charcoal);
-      color: var(--text-white);
-      line-height: 1.65;
-    }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg-charcoal); color: var(--text-white); line-height: 1.65; }
     a { color: var(--sky-accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    header {
-      background: rgba(11, 15, 23, 0.96);
-      border-bottom: 1px solid var(--steel-border);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-    .nav-wrap {
-      max-width: 1160px;
-      margin: 0 auto;
-      padding: 16px 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
+    header { background: rgba(11,15,23,0.96); border-bottom: 1px solid var(--steel-border); position: sticky; top: 0; z-index: 100; }
+    .nav-wrap { max-width: 1160px; margin: 0 auto; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
     .brand { display: flex; align-items: center; gap: 12px; color: var(--text-white); font-weight: 700; font-size: 1.08rem; }
-    .brand:hover { text-decoration: none; }
     nav { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
     nav a { color: #cbd5e1; font-size: 0.93rem; font-weight: 500; }
-    nav a:hover, nav a.active { color: var(--sky-accent); text-decoration: none; }
     .btn-nav { background: var(--sky-accent); color: #0b0f17 !important; padding: 8px 16px; border-radius: 6px; font-weight: 700; }
-
-    .hero {
-      background: radial-gradient(circle at 80% 20%, #172a46 0%, var(--bg-charcoal) 68%);
-      padding: 64px 24px;
-      border-bottom: 1px solid var(--steel-border);
-    }
+    .page-header { background: radial-gradient(circle at 75% 15%, #172a46 0%, var(--bg-charcoal) 70%); padding: 56px 24px 44px; border-bottom: 1px solid var(--steel-border); }
     .container { max-width: 1160px; margin: 0 auto; }
-    .badge {
-      display: inline-block;
-      background: rgba(245, 158, 11, 0.14);
-      color: #fbbf24;
-      border: 1px solid rgba(245, 158, 11, 0.35);
-      padding: 5px 14px;
-      border-radius: 999px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
-    .hero h1 { font-size: 2.35rem; margin-bottom: 12px; }
-    .hero p { color: var(--text-muted); font-size: 1.06rem; max-width: 720px; }
-
-    section { padding: 64px 24px; }
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 0.85fr 1.15fr;
-      gap: 40px;
-      align-items: start;
-    }
-    .info-card {
-      background: var(--bg-card);
-      border: 1px solid var(--steel-border);
-      border-radius: 12px;
-      padding: 28px;
-      margin-bottom: 20px;
-    }
-    .info-card h3 { color: var(--sky-accent); font-size: 1.08rem; margin-bottom: 8px; }
-    .info-card p { color: #cbd5e1; font-size: 0.96rem; }
-
-    .form-card {
-      background: var(--bg-card);
-      border: 1px solid var(--steel-border);
-      border-radius: 12px;
-      padding: 34px;
-    }
-    .form-group { margin-bottom: 18px; }
-    label { display: block; font-size: 0.9rem; font-weight: 600; margin-bottom: 6px; color: #e2e8f0; }
-    input, select, textarea {
-      width: 100%;
-      background: var(--bg-navy);
-      border: 1px solid var(--steel-border);
-      color: var(--text-white);
-      padding: 12px 14px;
-      border-radius: 6px;
-      font-size: 0.95rem;
-      font-family: inherit;
-    }
-    input:focus, select:focus, textarea:focus {
-      outline: none;
-      border-color: var(--sky-accent);
-    }
-    .btn-submit {
-      width: 100%;
-      background: var(--sky-accent);
-      color: #0b0f17;
-      border: none;
-      padding: 14px;
-      border-radius: 6px;
-      font-size: 1rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .btn-submit:hover { background: var(--sky-hover); }
-    .fallback-note {
-      margin-top: 14px;
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      text-align: center;
-    }
-
-    footer {
-      background: #070a10;
-      border-top: 1px solid var(--steel-border);
-      padding: 44px 24px;
-      color: var(--text-muted);
-      font-size: 0.9rem;
-    }
-    .footer-grid { max-width: 1160px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 24px; }
-    .footer-links { display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 12px; }
-    @media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; } }
+    .eyebrow { color: var(--sky-accent); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 10px; }
+    h1 { font-size: 2.35rem; font-weight: 800; margin-bottom: 14px; }
+    .lead { color: var(--text-muted); font-size: 1.06rem; max-width: 780px; }
+    .visual-box { background: var(--bg-card); border: 1px solid var(--steel-border); border-radius: 12px; padding: 20px; margin-top: 32px; box-shadow: 0 16px 32px rgba(0,0,0,0.35); }
+    section { padding: 56px 24px 76px; }
+    .split { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 32px; align-items: start; }
+    .card { background: var(--bg-card); border: 1px solid var(--steel-border); border-radius: 10px; padding: 30px; }
+    .card h2 { font-size: 1.3rem; margin-bottom: 16px; }
+    .info-row { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 20px; }
+    .info-row strong { display: block; color: var(--text-white); font-size: 0.95rem; }
+    .info-row span, .info-row a { color: var(--text-muted); font-size: 0.94rem; }
+    .info-row a { color: var(--sky-accent); }
+    label { display: block; font-size: 0.88rem; font-weight: 600; color: #cbd5e1; margin-bottom: 6px; }
+    input, select, textarea { width: 100%; background: #0b0f17; border: 1px solid var(--steel-border); border-radius: 6px; padding: 11px 14px; color: var(--text-white); font-family: inherit; font-size: 0.95rem; margin-bottom: 16px; }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--sky-accent); }
+    .btn-primary { background: var(--sky-accent); color: #0b0f17; padding: 13px 24px; border-radius: 6px; font-weight: 700; border: none; cursor: pointer; font-size: 0.96rem; width: 100%; }
+    footer { background: #070a10; border-top: 1px solid var(--steel-border); padding: 40px 24px; color: var(--text-muted); font-size: 0.9rem; }
+    @media (max-width: 820px) { .split { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
-
   <header>
     <div class="nav-wrap">
       <a href="index.html" class="brand">
-        <svg width="34" height="34" viewBox="0 0 40 40" fill="none">
-          <path d="M20 3L6 9V19C6 28.2 11.9 36.6 20 39C28.1 36.6 34 28.2 34 19V9L20 3Z" fill="#162032" stroke="#38BDF8" stroke-width="2"/>
-          <path d="M20 10V27M13 17H27M12 24C14.5 27.5 17 29 20 29C23 29 25.5 27.5 28 24" stroke="#F8FAFC" stroke-width="2.2" stroke-linecap="round"/>
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="18" fill="#0f172a" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <path d="M20 5L8 10V19C8 27.2 13.1 34.6 20 37C26.9 34.6 32 27.2 32 19V10L20 5Z" fill="#162032" stroke="#38BDF8" stroke-width="2"/>
+          <path d="M20 11V26M14 17H26M13 23C15.5 26 17.5 27.5 20 27.5C22.5 27.5 24.5 26 27 23" stroke="#F8FAFC" stroke-width="2" stroke-linecap="round"/>
         </svg>
         <span>SysCent Maritime Cybersecurity LLC</span>
       </a>
@@ -154,87 +60,99 @@
         <a href="index.html">Home</a>
         <a href="services.html">Services</a>
         <a href="about.html">About</a>
-        <a href="contact.html" class="active">Contact</a>
+        <a href="contact.html">Contact</a>
         <a href="contact.html" class="btn-nav">Request Assessment</a>
       </nav>
     </div>
   </header>
 
-  <section class="hero">
+  <div class="page-header">
     <div class="container">
-      <div class="badge">Pre-Launch &bull; Operational Launch April 2027</div>
+      <div class="eyebrow">Pre-Launch &amp; Advisory Inquiries</div>
       <h1>Request a Maritime Cyber Assessment</h1>
-      <p>SysCent Maritime is accepting pre-launch inquiries. Tell us about your vessel, fleet, or port security needs and we will be in touch.</p>
+      <p class="lead">Connect directly with SysCent Maritime Cybersecurity LLC to discuss fleet OT/IT risk assessments, IMO/IACS readiness, or pre-launch briefings ahead of April 2027.</p>
+
+      <div class="visual-box">
+        <svg viewBox="0 0 920 155" width="100%" xmlns="http://w3.org">
+          <rect width="920" height="155" rx="8" fill="#090e17"/>
+          <text x="460" y="24" fill="#38bdf8" font-size="11.5" font-weight="bold" text-anchor="middle" letter-spacing="1.4">3-STEP ENGAGEMENT &amp; VESSEL READINESS WORKFLOW</text>
+          <line x1="250" y1="84" x2="340" y2="84" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/>
+          <line x1="580" y1="84" x2="670" y2="84" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/>
+
+          <rect x="30" y="42" width="220" height="90" rx="8" fill="#162032" stroke="#38bdf8" stroke-width="1.5"/>
+          <text x="140" y="66" fill="#38bdf8" font-size="11" font-weight="bold" text-anchor="middle">STEP 1 &bull; SCOPING CALL</text>
+          <text x="140" y="88" fill="#f8fafc" font-size="11" text-anchor="middle">Fleet Class, Bridge/ECR Profile</text>
+          <text x="140" y="106" fill="#94a3b8" font-size="10" text-anchor="middle">&amp; Flag / Class Target Dates</text>
+
+          <rect x="350" y="42" width="220" height="90" rx="8" fill="#162032" stroke="#34d399" stroke-width="1.5"/>
+          <text x="460" y="66" fill="#34d399" font-size="11" font-weight="bold" text-anchor="middle">STEP 2 &bull; PASSIVE AUDIT</text>
+          <text x="460" y="88" fill="#f8fafc" font-size="11" text-anchor="middle">Zero-Disruption Port or</text>
+          <text x="460" y="106" fill="#94a3b8" font-size="10" text-anchor="middle">Voyage OT/IT Review</text>
+
+          <rect x="670" y="42" width="220" height="90" rx="8" fill="#162032" stroke="#fbbf24" stroke-width="1.5"/>
+          <text x="780" y="66" fill="#fbbf24" font-size="11" font-weight="bold" text-anchor="middle">STEP 3 &bull; REMEDIATION PLAN</text>
+          <text x="780" y="88" fill="#f8fafc" font-size="11" text-anchor="middle">SMS Annexes, Segmentation</text>
+          <text x="780" y="106" fill="#94a3b8" font-size="10" text-anchor="middle">&amp; Crew Drill Playbooks</text>
+        </svg>
+      </div>
     </div>
-  </section>
+  </div>
 
   <section>
-    <div class="container contact-grid">
-      <div>
-        <div class="info-card">
-          <h3>Direct Email</h3>
-          <p><a href="mailto:dilip@syscentmaritime.com">dilip@syscentmaritime.com</a></p>
-          <p style="margin-top:6px; font-size:0.88rem; color:#94a3b8;">For assessment inquiries, partnership discussions, and pre-launch consultations.</p>
+    <div class="container split">
+      <div class="card">
+        <h2>Direct Contact &amp; Headquarters</h2>
+        <div class="info-row">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div>
+            <strong>Registered Office</strong>
+            <span>6075 The Corners Pkwy NW #210<br/>Peachtree Corners, GA 30092</span>
+          </div>
         </div>
-        <div class="info-card">
-          <h3>Headquarters Location</h3>
-          <p>Syscent Maritime Cybersecurity LLC<br />6075 The Corners Pkwy NW #210<br />Peachtree Corners, GA 30092, USA</p>
+        <div class="info-row">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <div>
+            <strong>Executive &amp; Advisory Email</strong>
+            <a href="mailto:dilip@syscentmaritime.com">dilip@syscentmaritime.com</a>
+          </div>
         </div>
-        <div class="info-card">
-          <h3>Operational Timeline</h3>
-          <p>Pre-Launch &bull; Operational Launch April 2027</p>
-          <p style="margin-top:6px; font-size:0.88rem; color:#94a3b8;">Accepting early vessel, fleet, and terminal advisory inquiries worldwide.</p>
+        <div class="info-row">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <div>
+            <strong>Operational Launch Milestone</strong>
+            <span>Full commercial advisory operations launching April 2027. Pre-launch consultations available now.</span>
+          </div>
         </div>
       </div>
 
-      <div class="form-card">
-        <form onsubmit="handleInquiry(event)">
-          <div class="form-group">
-            <label for="fullName">Full Name *</label>
-            <input type="text" id="fullName" required placeholder="Capt. / Chief Eng. / Director Name" />
-          </div>
-          <div class="form-group">
-            <label for="org">Company / Organization</label>
-            <input type="text" id="org" placeholder="Shipping Company or Port Authority" />
-          </div>
-          <div class="form-group">
-            <label for="orgType">Organization Type</label>
-            <select id="orgType">
-              <option value="Shipping Company">Shipping Company</option>
-              <option value="Vessel Operator">Vessel Operator</option>
-              <option value="Fleet Manager">Fleet Manager</option>
-              <option value="Port Authority / Terminal Operator">Port Authority / Terminal Operator</option>
-              <option value="Port Logistics Firm">Port Logistics Firm</option>
-              <option value="Government / Regulatory Agency">Government / Regulatory Agency</option>
-              <option value="Other">Other</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="email">Email Address *</label>
-            <input type="email" id="email" required placeholder="name@company.com" />
-          </div>
-          <div class="form-group">
-            <label for="service">Service of Interest</label>
-            <select id="service">
-              <option value="Vessel OT & IT Risk Assessment">Vessel OT &amp; IT Risk Assessment</option>
-              <option value="IMO / USCG / BIMCO / IACS Compliance Readiness">IMO / USCG / BIMCO / IACS Compliance Readiness</option>
-              <option value="Maritime Incident Response & Tabletop Exercise">Maritime Incident Response &amp; Tabletop Exercise</option>
-              <option value="Port & Supply Chain Security Advisory">Port &amp; Supply Chain Security Advisory</option>
-              <option value="General Inquiry">General Inquiry</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="notes">Tell us about your needs *</label>
-            <textarea id="notes" rows="4" required placeholder="Fleet size, vessel types, target compliance timelines, or port/terminal scope..."></textarea>
-          </div>
-          <button type="submit" class="btn-submit">Send Inquiry</button>
-          <p class="fallback-note">Prefer your email client? <a href="mailto:dilip@syscentmaritime.com">Click here to email dilip@syscentmaritime.com directly.</a></p>
+      <div class="card">
+        <h2>Send an Assessment Inquiry</h2>
+        <form action="mailto:dilip@syscentmaritime.com" method="post" enctype="text/plain">
+          <label for="name">Full Name &amp; Title</label>
+          <input type="text" id="name" name="Name" placeholder="e.g., Capt. R. Sharma, DPA / Fleet Superintendent" required />
+
+          <label for="org">Company / Vessel Operator / Port Authority</label>
+          <input type="text" id="org" name="Organization" placeholder="Organization name" required />
+
+          <label for="email">Work Email</label>
+          <input type="email" id="email" name="Email" placeholder="name@company.com" required />
+
+          <label for="scope">Primary Area of Interest</label>
+          <select id="scope" name="Scope">
+            <option>Vessel OT/IT Risk Assessment</option>
+            <option>IMO MSC.428(98) / IACS UR E26 &amp; E27 Compliance</option>
+            <option>Maritime Incident Response &amp; Tabletop Exercise</option>
+            <option>Port &amp; Terminal Facility Cyber Advisory</option>
+            <option>MCAII Crew Training &amp; Curriculum</option>
+          </select>
+
+          <label for="notes">Vessel Type, Fleet Size, or Project Notes</label>
+          <textarea id="notes" name="Notes" rows="4" placeholder="Briefly describe your fleet profile, target audit timeline, or questions..."></textarea>
+
+          <button type="submit" class="btn-primary">Compose Email Inquiry</button>
         </form>
       </div>
     </div>
   </section>
 
   <footer>
-    <div class="footer-grid">
-      <div>
-        <p style="color:#f8fafc; font-weight:700; margin-bottom:6px;">Syscent Maritime Cybersecurity LLC</p>
